@@ -1,0 +1,38 @@
+# ================================
+# RAG / LLM Core
+# ================================
+langchain
+langchain_community
+langchain_google_genai
+langchain_groq
+langchain_openai
+langchain_huggingface
+langchain-mistralai
+
+# ================================
+# Embedding Models
+# ================================
+sentence-transformers
+
+# ================================
+# Vectorstore / Indexing
+# ================================
+faiss-cpu
+
+# ================================
+# Document Processing
+# ================================
+pypdf
+pyyaml
+huggingface_hub
+
+# ================================
+# Web / API
+# ================================
+flask
+
+# ================================
+# Utilities
+# ================================
+python-dotenv
+structlog

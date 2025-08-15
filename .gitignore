@@ -1,0 +1,75 @@
+# Python cache / build files
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+build/
+dist/
+.eggs/
+medical_rag_bot.egg-info
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+medi_bot_312/
+
+# Logs & debug
+logs/
+*.log
+*.out
+*.err
+
+# Cache
+.cache/
+.cache/*
+.cache_dir/
+cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+
+# Config & credentials
+*.ini
+*.yaml
+*.yml
+*.toml
+config.json
+secrets.json
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Data & models
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.pkl
+*.joblib
+models/
+checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# reference
+reference
